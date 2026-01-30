@@ -1,0 +1,2 @@
+dotnet-ef migrations add "NomeDaAtualizacao"
+dotnet-ef database update
