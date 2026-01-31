@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\PROJETOS\\MODULOAPI\\MODULOAPI.csproj": {}
+    "C:\\PROJETOS\\ProjetosAprendizado\\MODULOAPI\\MODULOAPI.csproj": {}
   },
   "projects": {
-    "C:\\PROJETOS\\MODULOAPI\\MODULOAPI.csproj": {
+    "C:\\PROJETOS\\ProjetosAprendizado\\MODULOAPI\\MODULOAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\PROJETOS\\MODULOAPI\\MODULOAPI.csproj",
+        "projectUniqueName": "C:\\PROJETOS\\ProjetosAprendizado\\MODULOAPI\\MODULOAPI.csproj",
         "projectName": "MODULOAPI",
-        "projectPath": "C:\\PROJETOS\\MODULOAPI\\MODULOAPI.csproj",
-        "packagesPath": "C:\\Users\\Eros Nascimento\\.nuget\\packages\\",
-        "outputPath": "C:\\PROJETOS\\MODULOAPI\\obj\\",
+        "projectPath": "C:\\PROJETOS\\ProjetosAprendizado\\MODULOAPI\\MODULOAPI.csproj",
+        "packagesPath": "C:\\Users\\erosl\\.nuget\\packages\\",
+        "outputPath": "C:\\PROJETOS\\ProjetosAprendizado\\MODULOAPI\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Eros Nascimento\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\erosl\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -82,7 +82,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

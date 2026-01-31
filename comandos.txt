@@ -1,2 +1,17 @@
+dotnet tool install --global dotnet-ef
+dotnet add package Microsoft.EntityFrameworkCore.Design
 dotnet-ef migrations add "NomeDaAtualizacao"
 dotnet-ef database update
+
+
+HTTP Verb - CRUD
+POST - Create
+GET - Read
+PUT - Update/Replace
+PATCH - Update/Modify
+DELETE - Delete
+
+1. STRING DE CONEXÃO
+2. CRIAR AS ENTIDADES(CLASSE E TABELA)
+3. CONTEXT QUE HERDA DE DB CONTEXT
+4.

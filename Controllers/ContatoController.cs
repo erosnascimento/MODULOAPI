@@ -20,7 +20,58 @@ namespace MODULOAPI.Controllers
         {
             _context.Add(contato);
             _context.SaveChanges();
+            return CreatedAtAction(nameof(ObterPorId), new { id = contato.Id }, contato);
+        }
+
+        [HttpGet("{id}")]
+        public IActionResult ObterPorId(int id)
+        {
+            var contato = _context.Contatos.Find(id);
+            if (contato == null)
+            {
+                return NotFound();
+            }
             return Ok(contato);
         }
+
+        [HttpGet("ObterPorNome/{nome}")]
+        public IActionResult ObterPorNome(string nome)
+        {
+            var contatos = _context.Contatos.Where(c => c.Nome.Contains(nome)).ToList();
+            return Ok(contatos);
+        }
+
+        [HttpPut("{id}")]
+        public IActionResult Atualizar(int id, Contato contatoAtualizado)
+        {
+            var contato = _context.Contatos.Find(id);
+            if (contato == null)
+            {
+                return NotFound();
+            }
+
+            contato.Nome = contatoAtualizado.Nome;
+            contato.Telefone = contatoAtualizado.Telefone;
+            contato.Ativo = contatoAtualizado.Ativo;
+
+            _context.Contatos.Update(contato);
+            _context.SaveChanges();
+            return Ok(contato);
+        }
+
+        [HttpDelete("{id}")]
+        public IActionResult Deletar(int id)
+        {
+            var contato = _context.Contatos.Find(id);
+            if (contato == null)
+            {
+                return NotFound();
+            }
+
+            _context.Contatos.Remove(contato);
+            _context.SaveChanges();
+            return NoContent();
+        }
+
     }
 }
